@@ -12,6 +12,8 @@
     border: 1px solid var(--color-od-1-light);
     border-radius: 4rem;
     overflow: hidden;
+
+    --offset: 5.25rem;
 }
 
 .topicText{
@@ -32,47 +34,47 @@
         transform: translate(0%);
     }
     80%{
-        transform: translate(min(calc(-100% + 5.25rem), 0px));
+        transform: translate(min(calc(-100% + var(--offset)), 0px));
     }
     100%{
-        transform: translate(min(calc(-100% + 5.25rem), 0px));
+        transform: translate(min(calc(-100% + var(--offset)), 0px));
     }
 }
 
 /*non-centered, all scroll, bounce back*/
 @keyframes textScroll2{
     0%{
-        transform: translate(max(0px, calc(-100% + 5.25rem)));
+        transform: translate(max(0px, calc(-100% + var(--offset))));
     }
     10%{
-        transform: translate(max(0px, calc(-100% + 5.25rem)));
+        transform: translate(max(0px, calc(-100% + var(--offset))));
     }
     50%{
-        transform: translate(min(calc(-100% + 5.25rem), 0px));
+        transform: translate(min(calc(-100% + var(--offset)), 0px));
     }
     60%{
-        transform: translate(min(calc(-100% + 5.25rem), 0px));
+        transform: translate(min(calc(-100% + var(--offset)), 0px));
     }
     100%{
-        transform: translate(max(0px, calc(-100% + 5.25rem)));
+        transform: translate(max(0px, calc(-100% + var(--offset))));
     }
 }
 
 /*centered, only long scroll, bounce back*/
 @keyframes textScroll3{
     0%{
-        transform: translate(max(0px, calc((-100% + 5.25rem) / 2)));
+        transform: translate(max(0px, calc((-100% + var(--offset)) / 2)));
     }
     10%{
-        transform: translate(max(0px, calc((-100% + 5.25rem) / 2)));
+        transform: translate(max(0px, calc((-100% + var(--offset)) / 2)));
     }
     50%{
-        transform: translate(min(calc(-100% + 5.25rem), calc((-100% + 5.25rem) / 2)));
+        transform: translate(min(calc(-100% + var(--offset)), calc((-100% + var(--offset)) / 2)));
     }
     60%{
-        transform: translate(min(calc(-100% + 5.25rem), calc((-100% + 5.25rem) / 2)));
+        transform: translate(min(calc(-100% + var(--offset)), calc((-100% + var(--offset)) / 2)));
     }
     100%{
-        transform: translate(max(0px, calc((-100% + 5.25rem) / 2)));
+        transform: translate(max(0px, calc((-100% + var(--offset)) / 2)));
     }
 }
