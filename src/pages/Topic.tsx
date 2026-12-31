@@ -45,7 +45,7 @@ export default function Topic(){
 }
 
 // fetch posts from backend
-async function loadPosts(setPosts: Function, topic: string){
+export async function loadPosts(setPosts: Function, topic: string){
     const response = await fetch(BackendUrls.postsByTopic + topic + "/");
     const postData: PostData = await response.json();
 

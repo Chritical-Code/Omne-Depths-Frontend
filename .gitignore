@@ -26,6 +26,4 @@ dist-ssr
 
 # Other
 .env
-
-# Vitest reports and artifacts
 .vitest/

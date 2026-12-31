@@ -4,14 +4,23 @@ MVP - Minimum Viable Product
 
 
 Nows:
-
 +url tests
-.left off at https://vitest.dev/guide/learn/async
--refresh basics on tests (different kinds)
--make some tests to test url changes automatically
--test my tests
--write down a plan to implement tests in previously coded features
+-left off at https://vitest.dev/guide/learn/writing-tests
+-learn how to integration test
+-make a list of backlog tests to add
 -create a reminder to make a couple tests for new features
+ ."Refactor parts of your code into a testable-function design."
+-look into adding component testing
+
++things to test
+-refactor topic splitter into a testable function
+-refactor a fetch json validator function for topics, then add a test
+-does backend url work
+-do i receive topics?
+-do  recieve posts?
+-does post generation return posts?
+-
+
 
 +search page
 -redesign page
