@@ -4,6 +4,10 @@ MVP - Minimum Viable Product
 
 
 Nows:
++refactor topic splitter into a testable function
+-add test
+
+
 +url tests
 -left off at https://vitest.dev/guide/learn/writing-tests
 -learn how to integration test
@@ -15,6 +19,7 @@ Nows:
 +things to test
 -refactor topic splitter into a testable function
 -refactor a fetch json validator function for topics, then add a test
+ .https://www.typescriptlang.org/docs/handbook/advanced-types.html
 -does backend url work
 -do i receive topics?
 -do  recieve posts?

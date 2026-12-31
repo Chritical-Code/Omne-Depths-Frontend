@@ -15,22 +15,7 @@ export default function Browse(){
         });
     }, []);
 
-    //group topics into rows of 3
-    let groupedTopics: Topic[][] = []
-    let topicIndex = 0;
-    while(topicIndex < topics.length){
-        let tempRow: Topic[] = []
-        let rowItemCounter = 0;
-        while(rowItemCounter < 3){
-            if(topicIndex >= topics.length){
-                break;
-            }
-            tempRow.push(topics[topicIndex])
-            rowItemCounter++;
-            topicIndex++;
-        }
-        groupedTopics.push(tempRow);
-    }
+    const groupedTopics = groupTopics(topics);
 
     const topicRows = groupedTopics.map((topicRow) => {
         return(
@@ -60,4 +45,26 @@ async function loadTopics(setTopics: Function){
     })
     
     setTopics(topics);
+}
+
+// split topics into groups of 3
+export function groupTopics(topics: Topic[]): Topic[][]{
+    let groupedTopics: Topic[][] = []
+    let topicIndex = 0;
+
+    while(topicIndex < topics.length){
+        let tempRow: Topic[] = []
+        let rowItemCounter = 0;
+        while(rowItemCounter < 3){
+            if(topicIndex >= topics.length){
+                break;
+            }
+            tempRow.push(topics[topicIndex])
+            rowItemCounter++;
+            topicIndex++;
+        }
+        groupedTopics.push(tempRow);
+    }
+
+    return groupedTopics;
 }
